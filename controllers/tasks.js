@@ -11,8 +11,8 @@ const getAllTasks = async (req, res) => {
 
   // 🧒 Explain: Send tasks to frontend
   res.status(200).json({
-    success: true, // 🧒 Explain: Operation worked
-    tasks,         // 🧒 Explain: Here are all the tasks
+    success: true, //  Explain: Operation worked
+    tasks,         // Explain: Here are all the tasks
   })
 }
 

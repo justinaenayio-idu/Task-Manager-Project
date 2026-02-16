@@ -13,7 +13,6 @@ const {
   getTask,       // Function to get one single task
   updateTask,    // Function to update a task
   deleteTask,    // Function to delete a task
-  editTask,      // (Imported but not used here)
 } = require('../controllers/tasks')
 
 
