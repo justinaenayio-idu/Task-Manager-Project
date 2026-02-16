@@ -1,0 +1,89 @@
+<!DOCTYPE html> 
+<!-- This tells the browser: "This is an HTML5 document" -->
+
+<html lang="en">
+  <!-- The root of the webpage. lang="en" means English language -->
+
+  <head>
+    <!-- Contains information ABOUT the page (not visible on screen) -->
+
+    <meta charset="UTF-8" />
+    <!-- Allows special characters and emojis -->
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Makes browser use latest rendering engine -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes page responsive on mobile devices -->
+
+    <!-- favicon (small icon on browser tab) -->
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+
+    <!-- Font Awesome library (for icons like edit, delete, check) -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.14.0/css/all.min.css"
+    />
+
+    <!-- Normalize CSS (resets browser default styles) -->
+    <link rel="stylesheet" href="./normalize.css" />
+
+    <!-- Main custom CSS file -->
+    <link rel="stylesheet" href="./main.css" />
+
+    <title>Task Manager || Final</title>
+    <!-- Title shown on browser tab -->
+  </head>
+
+  <body>
+    <!-- Everything visible on the page -->
+
+    <!-- Task Form -->
+    <form class="task-form">
+      <!-- This form allows users to create a task -->
+
+      <h4>task manager</h4>
+
+      <div class="form-control">
+        <!-- Input field for typing task -->
+
+        <input
+          type="text"
+          name="name"
+          class="task-input"
+          placeholder="e.g. wash dishes"
+        />
+
+        <!-- Submit button -->
+        <button type="submit" class="btn submit-btn">
+          submit
+        </button>
+      </div>
+
+      <!-- Area to show success or error messages -->
+      <div class="form-alert"></div>
+    </form>
+
+
+    <!-- Section that displays tasks -->
+    <section class="tasks-container">
+
+      <!-- Loading message -->
+      <p class="loading-text">Loading...</p>
+
+      <!-- Where all tasks will be inserted dynamically -->
+      <div class="tasks"></div>
+
+    </section>
+
+
+    <!-- Axios library (used to talk to backend API) -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"
+    ></script>
+
+    <!-- Your custom JavaScript file -->
+    <script src="./browser-app.js"></script>
+
+  </body>
+</html>

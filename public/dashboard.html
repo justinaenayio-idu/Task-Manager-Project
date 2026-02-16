@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Task Dashboard</title>
+  <link rel="stylesheet" href="./main.css" />
+</head>
+<body>
+  <section class="dashboard">
+    <h4>Task Dashboard</h4>
+
+    <div class="stats">
+      <p>Total Tasks: <span id="total"></span></p>
+      <p>Completed: <span id="completed"></span></p>
+      <p>Pending: <span id="pending"></span></p>
+    </div>
+
+    <canvas id="taskChart" width="400" height="400"></canvas>
+
+    <a href="index.html" class="btn">Back to Tasks</a>
+  </section>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="./dashboard.js"></script>
+</body>
+</html>

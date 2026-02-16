@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!-- Tells the browser this is an HTML5 document -->
+
+<html lang="en">
+  <!-- Root element of the page. Language is English -->
+
+  <head>
+    <!-- Contains page settings (not visible content) -->
+
+    <meta charset="UTF-8" />
+    <!-- Supports special characters -->
+
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <!-- Uses latest browser rendering engine -->
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <!-- Makes page responsive on mobile -->
+
+    <!-- Browser tab icon -->
+    <link rel="shortcut icon" href="./favicon.ico" type="image/x-icon" />
+
+    <!-- Reset browser default styles -->
+    <link rel="stylesheet" href="./normalize.css" />
+
+    <!-- Your main custom styles -->
+    <link rel="stylesheet" href="./main.css" />
+
+    <title>Edit Task || Final</title>
+    <!-- Title shown in browser tab -->
+  </head>
+
+  <body>
+
+    <!-- Main container for page layout -->
+    <div class="container">
+
+      <!-- Form for editing a single task -->
+      <form class="single-task-form">
+
+        <h4>Edit Task</h4>
+
+        <!-- Display Task ID -->
+        <div class="form-control">
+          <label>Task ID</label>
+          <p class="task-edit-id"></p>
+        </div>
+
+        <!-- Edit task name -->
+        <div class="form-control">
+          <label for="name">Name</label>
+          <input type="text" name="name" class="task-edit-name" />
+        </div>
+
+        <!-- Checkbox for completed status -->
+        <div class="form-control">
+          <label for="completed">completed</label>
+          <input type="checkbox" name="completed" class="task-edit-completed" />
+        </div>
+
+        <!-- Submit button -->
+        <button type="submit" class="block btn task-edit-btn">
+          edit
+        </button>
+
+        <!-- Alert message area -->
+        <div class="form-alert"></div>
+
+      </form>
+
+      <!-- Link back to main task list -->
+      <a href="index.html" class="btn back-link">
+        back to tasks
+      </a>
+
+    </div>
+
+
+    <!-- Axios library (used for API requests) -->
+    <script
+      src="https://cdnjs.cloudflare.com/ajax/libs/axios/0.21.1/axios.min.js"
+    ></script>
+
+    <!-- JavaScript logic for editing task -->
+    <script src="./edit-task.js"></script>
+
+  </body>
+</html>
